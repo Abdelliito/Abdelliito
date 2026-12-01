@@ -13,6 +13,7 @@ I enjoy working across the full stack, from designing responsive interfaces to d
 | Project | Description |
 |---|---|
 | **TutorSpot** | A Tutor finding platform  |
+| **CivicShield AI** |AI-Powered Civic Issue |
 | **TheXI** | A World Cup football tracker |
 | **Vendora** | A multi-vendor e-commerce platform |
 | **Hate Speech Detection** | An ML model for detecting hate speech in text |
